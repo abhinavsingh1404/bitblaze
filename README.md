@@ -153,7 +153,7 @@ BiteBlaze-Food-Delivery-Application/
 ## 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/Akshatsrivastava26/BiteBlaze-Food-Delivery-Application.git
+git clone https://github.com/abhinavsingh1404/bitblaze
 cd BiteBlaze-Food-Delivery-Application
 ```
 
@@ -308,13 +308,6 @@ This project is licensed under the MIT License.
 
 ---
 
-# 👨‍💻 Author
-
-**Akshat Kumar Srivastava**
-
-* GitHub: [https://github.com/Akshatsrivastava26](https://github.com/Akshatsrivastava26)
-
----
 
 # ⭐ Support
 
